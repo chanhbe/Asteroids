@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Alien">
+    <Position X="24.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAQAggCAAAAAAAIAAAAAAAAADAQAACAAgACCgAEA=</HashCode>
+      <FileName>Assets\Scripts\Alien.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="AlienSpawner">
+    <Position X="11.25" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAECAAAAAEAAACEBAAAAAAAAAAAAAQAAAA=</HashCode>
+      <FileName>Assets\Scripts\AlienSpawner.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Bullet">
+    <Position X="36.5" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAQAAAAAAAAAAAAAACAAAAAAAAQAAAAAgACAAAEA=</HashCode>
+      <FileName>Assets\Scripts\Bullet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DifficultySelector">
+    <Position X="38.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAAAAAAAAAAAEAAAAAABAAAAAAAAAAAAAAACA=</HashCode>
+      <FileName>Assets\Scripts\DifficultySelector.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GameManager">
+    <Position X="27" Y="6.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAlUoCQBtAAAIQIAITEIAABgBAKABAIBRQRAAAAQEFQ=</HashCode>
+      <FileName>Assets\Scripts\GameManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GameOverButton">
+    <Position X="13.5" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\GameOverButton.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Gem">
+    <Position X="9" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\Gem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GemSpawner">
+    <Position X="20.25" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>UAAIAAAAAAAAAAAAAEAAAAAAAAAACAAAAAAAABAABAA=</HashCode>
+      <FileName>Assets\Scripts\GemSpawner.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="InfoButton">
+    <Position X="32" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAIAAAAAAAAAAIAAAAAAAAAAAAAAAAAAIAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\InfoButton.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PlayAgainButton">
+    <Position X="29.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\PlayAgainButton.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="PlayButton">
+    <Position X="43.25" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAABA=</HashCode>
+      <FileName>Assets\Scripts\PlayButton.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Player">
+    <Position X="18" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IEUAAAAAAgAABAAAAAAAAAAQAAABAAAQAAAgECAAAEA=</HashCode>
+      <FileName>Assets\Scripts\Player.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QuitButton">
+    <Position X="34.25" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\QuitButton.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SkillController">
+    <Position X="22.5" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAgCgAACAAIAEAEAAAAAAAAAAgAAAAAAAAAAA=</HashCode>
+      <FileName>Assets\Scripts\SkillController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SkillManager">
+    <Position X="41" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAgAACAAIAEAEQAAAAAABAgAAAAQAgAAAAA=</HashCode>
+      <FileName>Assets\Scripts\SkillManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrackingBullet">
+    <Position X="15.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAAAIAAAAAAAAEAAgQAAAAAAAAAAAAI=</HashCode>
+      <FileName>Assets\Scripts\TrackingBullet.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UnityEngine.MonoBehaviour">
+    <Position X="26.5" Y="1" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Enum Name="GemType">
+    <Position X="29.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAIAAAAAAAEAAAAAAAAAAAAAAAAAAACA=</HashCode>
+      <FileName>Assets\Scripts\Gem.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
